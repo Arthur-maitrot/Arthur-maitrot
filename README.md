@@ -1,25 +1,35 @@
-# Arthur M.
+# Arthur Maitrot
 
-**Étudiant en première année de BTS SIO SISR**  
-Systèmes · Réseaux · Virtualisation · Cybersécurité
+**Étudiant en BTS SIO SISR · IPSSI Saint-Quentin-en-Yvelines**
 
-Je construis des maquettes pour comprendre comment un poste accède à un service, comment un pare-feu filtre ce trafic et comment vérifier le résultat. Je cherche à développer ces compétences en stage ou en alternance, au sein d’une équipe qui administre et sécurise des infrastructures.
+Je recherche un stage du **26 avril au 26 juin 2027** en administration systèmes et réseaux, avec des missions de support informatique. Je souhaite approfondir la sécurisation des infrastructures et la supervision des services.
 
-![Technologies principales · VirtualBox, Linux, Windows Server et pfSense](technologies.svg)
+## Mes réalisations en formation
 
-## Ce que je pratique
+Je documente 11 laboratoires individuels qui constituent une infrastructure virtualisée évolutive.
 
-- **Systèmes** · Windows 11, Windows Server, Debian et Ubuntu. Déploiement de machines virtuelles avec VirtualBox.
-- **Réseaux et sécurité** · IPv4, DHCP, DNS, segmentation LAN et SERVEURS, filtrage et NAT avec pfSense.
-- **Services** · AD DS et GPO, Apache, PHP, MariaDB et certificats TLS.
-- **Développement** · Pratique de Bash et PowerShell pour l’administration, premières requêtes SQL et [exercices Python](https://github.com/Arthur-maitrot/python-foundations).
-
-## Projets de formation
-
-| Projet | Ce que j’y documente |
+| Projet | Résultat observé |
 |---|---|
-| [RP5 — Segmentation et filtrage](https://github.com/Arthur-maitrot/bts-sio-sisr-labs/tree/main/RP5-Segmentation-Filtrage) | Séparation des réseaux, matrice de flux et effet de l’ordre des règles. |
-| [RP6 — Serveur web et HTTPS](https://github.com/Arthur-maitrot/bts-sio-sisr-labs/tree/main/RP6-Web-Database-HTTPS) | Inventaire dynamique, base locale et redirection HTTPS. |
-| [RP8 — Active Directory, DNS et GPO](https://github.com/Arthur-maitrot/bts-sio-sisr-labs/tree/main/RP8-Active-Directory-DNS-GPO) | Domaine de test, résolution du site interne et stratégies ciblées par unité d’organisation. |
+| [Active Directory, DNS et GPO](https://github.com/Arthur-maitrot/bts-sio-sisr-labs/tree/main/RP8-Active-Directory-DNS-GPO) | Domaine de test, poste joint et stratégies ciblées vérifiées |
+| [Haute disponibilité pfSense](https://github.com/Arthur-maitrot/bts-sio-sisr-labs/tree/main/RP9-Haute-Disponibilite-CARP) | 62 réponses sur 63 au ping pendant un test de bascule |
+| [Supervision Zabbix](https://github.com/Arthur-maitrot/bts-sio-sisr-labs/tree/main/RP10-Supervision-Zabbix) | Panne Apache détectée en 33 secondes, résolution automatique |
+| [Gestion de parc GLPI](https://github.com/Arthur-maitrot/bts-sio-sisr-labs/tree/main/RP11-Gestion-Parc-GLPI) | 6 machines inventoriées, 3 tickets simulés clôturés |
 
-[Voir les huit laboratoires BTS SIO SISR](https://github.com/Arthur-maitrot/bts-sio-sisr-labs)
+## Compétences techniques
+
+| Domaine | Technologies mises en pratique |
+|---|---|
+| Systèmes et virtualisation | Windows Server, Windows 11 Pro, Debian, Ubuntu, VirtualBox |
+| Réseaux | IPv4, DHCP, DNS, NAT, segmentation, pfSense |
+| Administration des infrastructures | Active Directory, GPO, SSH, Bash, PowerShell |
+| Sécurité et disponibilité | Filtrage, TLS/HTTPS, CARP, pfsync, XMLRPC |
+| Supervision et support | Zabbix, SNMP, GLPI, gestion des incidents |
+| Services applicatifs | Apache, PHP, MariaDB |
+
+## Portfolio technique
+
+[Découvrir les 11 RP et leurs preuves de réalisation](https://github.com/Arthur-maitrot/bts-sio-sisr-labs)
+
+[Exercices Python](https://github.com/Arthur-maitrot/python-foundations) · Formation et progression personnelle en programmation.
+
+Les résultats présentés proviennent de travaux pratiques en environnement de formation. Les comptes rendus complets et les configurations sensibles restent privés.
