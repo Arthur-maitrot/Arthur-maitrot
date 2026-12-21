@@ -10,10 +10,10 @@ Je documente 11 laboratoires individuels qui constituent une infrastructure virt
 
 | Projet | Résultat observé |
 |---|---|
-| [Active Directory, DNS et GPO](https://github.com/Arthur-maitrot/bts-sio-sisr-labs/tree/main/RP8-Active-Directory-DNS-GPO) | Domaine de test, poste joint et stratégies ciblées vérifiées |
-| [Haute disponibilité pfSense](https://github.com/Arthur-maitrot/bts-sio-sisr-labs/tree/main/RP9-Haute-Disponibilite-CARP) | 62 réponses sur 63 au ping pendant un test de bascule |
-| [Supervision Zabbix](https://github.com/Arthur-maitrot/bts-sio-sisr-labs/tree/main/RP10-Supervision-Zabbix) | Panne Apache détectée en 33 secondes, résolution automatique |
-| [Gestion de parc GLPI](https://github.com/Arthur-maitrot/bts-sio-sisr-labs/tree/main/RP11-Gestion-Parc-GLPI) | 6 machines inventoriées, 3 tickets simulés clôturés |
+| [Active Directory, DNS et GPO](https://github.com/Arthur-maitrot/portfolio-bts-sio/tree/main/RP8-Active-Directory-DNS-GPO) | Domaine de test, poste joint et stratégies ciblées vérifiées |
+| [Haute disponibilité pfSense](https://github.com/Arthur-maitrot/portfolio-bts-sio/tree/main/RP9-Haute-Disponibilite-CARP) | 62 réponses sur 63 au ping pendant un test de bascule |
+| [Supervision Zabbix](https://github.com/Arthur-maitrot/portfolio-bts-sio/tree/main/RP10-Supervision-Zabbix) | Panne Apache détectée en 33 secondes, résolution automatique |
+| [Gestion de parc GLPI](https://github.com/Arthur-maitrot/portfolio-bts-sio/tree/main/RP11-Gestion-Parc-GLPI) | 6 machines inventoriées, 3 tickets simulés clôturés |
 
 ## Compétences techniques
 
@@ -28,7 +28,7 @@ Je documente 11 laboratoires individuels qui constituent une infrastructure virt
 
 ## Portfolio technique
 
-[Découvrir les 11 RP et leurs preuves de réalisation](https://github.com/Arthur-maitrot/bts-sio-sisr-labs)
+[Découvrir les 11 RP et leurs résultats de tests](https://github.com/Arthur-maitrot/portfolio-bts-sio)
 
 [Exercices Python](https://github.com/Arthur-maitrot/python-foundations) · Formation et progression personnelle en programmation.
 
