@@ -28,8 +28,8 @@ Je documente 11 laboratoires individuels qui constituent une infrastructure virt
 
 ## Portfolio technique
 
-[Découvrir les 11 RP et leurs résultats de tests](https://github.com/Arthur-maitrot/portfolio-bts-sio)
+**[Ouvrir mon portfolio en ligne](https://arthur-maitrot.github.io/portfolio-bts-sio/)** — présentation des compétences, schéma interactif et fiches des réalisations.
 
-[Exercices Python](https://github.com/Arthur-maitrot/python-foundations) · Formation et progression personnelle en programmation.
+[Consulter les 11 RP sur GitHub](https://github.com/Arthur-maitrot/portfolio-bts-sio)
 
 Les résultats présentés proviennent de travaux pratiques en environnement de formation. Les comptes rendus complets et les configurations sensibles restent privés.
